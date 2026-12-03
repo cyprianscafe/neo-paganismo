@@ -36,7 +36,7 @@ Ainda assim, os Druidas Reformados compartilham conceitos fundamentais com os dr
   ### Dados de Arquivo
   - **Formato do Material:** Texto Íntegro
   - **Linhagem/Tradição:** Neodruidismo
-  - **Período Histórico:** 90s
+  - **Período Histórico:** 1999
   - **Autor:** **Isaac Bonewits**
   - **Origem:** _neopagan.net_
   - **Idioma Original:** Inglês
